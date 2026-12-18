@@ -1,0 +1,15 @@
+{
+  "name": "stupidslackbot-hcadv-4-26",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+
+    "scripts": {
+    "build": "tsc",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts"
+  },
+  "type": "module"
+}
