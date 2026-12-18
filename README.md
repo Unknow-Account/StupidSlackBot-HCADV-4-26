@@ -1,6 +1,22 @@
 # What is this?
 
-text
+It is a shitty bot, right now
+
+/command -> returns some text
+
+:static-scream: -> returns cursed helped
+
+joining a channel -> returns a message telling you not to get lost.
+
+
+# Demo
+
+  https://app.slack.com/client/E09V59WQY1E/C0CTHPF086B
+
+  
+# How is it built
+
+nodejs, npm, typescript, all of that. See below
 
 # How to install/setup
 
